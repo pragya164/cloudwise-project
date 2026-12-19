@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode so the dark navy theme stays consistent regardless of OS setting */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #060d1f;
+  --foreground: #f1f5f9;
+  --surface: #0c162d;
+  --surface-elevated: #111e3a;
+  --border-subtle: #1e2d4a;
+  --accent-cyan: #22d3ee;
+  --accent-blue: #3b82f6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* Keep base colors consistent with the dark navy CloudWise theme */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}
